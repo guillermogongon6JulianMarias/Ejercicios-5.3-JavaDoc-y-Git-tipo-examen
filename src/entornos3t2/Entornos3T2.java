@@ -5,9 +5,11 @@
 package entornos3t2;
 
 /**
- * Clase principal, sólo sirve para crear objetos y probar
+ * Clase principal, sólo sirve para crear objetos y probar.
+ * Me agencio este comentario como mío.
  *
- * @author PACO
+ * @author Guillermo Gonzalez
+ * @version 0.1v
  */
 public class Entornos3T2 {
 
