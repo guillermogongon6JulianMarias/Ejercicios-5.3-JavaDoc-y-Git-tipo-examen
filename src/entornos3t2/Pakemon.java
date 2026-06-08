@@ -6,7 +6,7 @@ package entornos3t2;
 
 /**
  *
- * @author PACO
+ * @author Guillermo González
  */
 public class Pakemon {
 
